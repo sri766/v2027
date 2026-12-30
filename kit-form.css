@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Parkinsans:wght@400;600&display=swap");
+
+.formkit-form {
+  background: #070D0D !important;
+  border-radius: 22px !important;
+  padding: 24px !important;
+  max-width: 700px !important;
+  font-family: Parkinsans, sans-serif !important;
+}
+.formkit-form .formkit-input {
+  background: #141A19 !important;
+  color: #FFF9EB !important;
+  border: 2px solid #FFF9EB !important;
+  border-radius: 12px !important;
+  padding: 15px 18px !important;
+  font-family: Parkinsans, sans-serif !important;
+  font-size: 16px !important;
+}
+.formkit-form .formkit-input::placeholder {
+  color: #FFF9EB !important;
+  opacity: .7 !important;
+}
+.formkit-form .formkit-input:focus {
+  border-color: #FF6700 !important;
+  outline: none !important;
+}
+.formkit-form .formkit-submit {
+  background: #FF6700 !important;
+  color: #070D0D !important;
+  border-radius: 12px !important;
+  font-family: Parkinsans, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+.formkit-form .formkit-submit > span {
+  background: transparent !important;
+  color: inherit !important;
+  padding: 16px 26px !important;
+}
+.formkit-form .formkit-submit:hover,
+.formkit-form .formkit-submit:focus-visible {
+  background: #FFF9EB !important;
+}
+.formkit-form .formkit-alert {
+  background: #FFF9EB !important;
+  color: #200F07 !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+}
+.formkit-form .formkit-powered-by-convertkit {
+  filter: invert(1) !important;
+}
